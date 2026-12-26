@@ -41,7 +41,7 @@ function initMap() {
     map = L.map('map', { zoomControl: false, attributionControl: false }).setView([currentCoords.lat, currentCoords.lon], 13);
 
     // NEW: CartoDB Dark Matter Map (Fixes the OSM block and looks way better)
-    L.tileLayer('https://tile.mierune.co.jp/mierune/{z}/{x}/{y}@2x.webp', {
+    L.tileLayer('https://tile.osm.ch/switzerland/{z}/{x}/{y}.png', {
         subdomains: 'abcd',
         maxZoom: 20
     }).addTo(map);
