@@ -38,9 +38,8 @@ function applyTranslations() {
 }
 
 function initMap() {
-    map = L.map('map', { zoomControl: false, attributionControl: false }).setView([currentCoords.lat, currentCoords.lon], 13);
+    map = L.map('map', { zoomControl: false, attributionControl: true }).setView([currentCoords.lat, currentCoords.lon], 13);
 
-    // NEW: CartoDB Dark Matter Map (Fixes the OSM block and looks way better)
     L.tileLayer('https://basemap.queeniemella.cc/tiles/countries/{z}/{x}/{y}.png', {
     maxZoom: 20,
     attribution: '© <a href="https://queeniemella.cc">queeniemella</a> | © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
