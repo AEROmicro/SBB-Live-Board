@@ -41,10 +41,10 @@ function initMap() {
     map = L.map('map', { zoomControl: false, attributionControl: false }).setView([currentCoords.lat, currentCoords.lon], 13);
 
     // NEW: CartoDB Dark Matter Map (Fixes the OSM block and looks way better)
-    L.tileLayer('https://tile.osm.ch/switzerland/{z}/{x}/{y}.png', {
-        subdomains: 'abcd',
-        maxZoom: 20
-    }).addTo(map);
+    L.tileLayer('https://basemap.queeniemella.cc/tiles/countries/{z}/{x}/{y}.png', {
+    maxZoom: 20,
+    attribution: '© <a href="https://queeniemella.cc">queeniemella</a> | © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
 
     marker = L.marker([currentCoords.lat, currentCoords.lon]).addTo(map);
 }
